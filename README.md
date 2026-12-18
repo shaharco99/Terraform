@@ -1,8 +1,10 @@
 # Terraform
 
+[![terraform](https://github.com/shaharco99/Terraform/actions/workflows/terraform.yml/badge.svg?branch=main)](https://github.com/shaharco99/Terraform/actions/workflows/terraform.yml)
+
 Terraform configurations for AWS, Azure, GCP, Linode and local Docker, written while learning and practising infrastructure as code. Each folder is an independent root module with its own providers and state.
 
-Every folder passes `terraform fmt -check` and `terraform validate`; a GitHub Actions workflow checks both on each pull request (no cloud credentials, no `apply`).
+Every folder passes `terraform fmt -check` and `terraform validate`; a GitHub Actions workflow checks both on every push to `main` and on each pull request (no cloud credentials, no `apply`).
 
 ## Folders
 
